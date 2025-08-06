@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>ATM Creations | Transform, Heal, Create</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f6f8fb;
+      color: #253545;
+    }
+    header {
+      background: linear-gradient(90deg, #6c42ee 0%, #fac748 100%);
+      color: #fff;
+      text-align: center;
+      padding: 50px 0 28px 0;
+    }
+    header h1 {
+      font-size: 2.4em;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.12em;
+    }
+    header p {
+      font-size: 1.18em;
+      color: #e7e2fa;
+    }
+    nav {
+      background: #fafbfe;
+      text-align: center;
+      box-shadow: 0 2px 7px #dccffa33;
+      padding: 0.85em 0;
+      position: sticky; top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #6241ab;
+      margin: 0 1.3em;
+      font-weight: 600;
+      font-size: 1em;
+      text-decoration: none;
+      letter-spacing: 1px;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: #fdbb17;
+    }
+    section {
+      max-width: 1040px;
+      margin: 3em auto;
+      padding: 0 1.2em;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 1px 8px #e4d6fa33;
+    }
+    h2 {
+      color: #6c42ee;
+      font-size: 1.35em;
+      margin-top: 0;
+    }
+    .about, .services, .gallery, .contact {
+      margin-bottom: 2em;
+      padding: 2em 1.1em;
+    }
+    .service-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+      gap: 1.5em;
+    }
+    .service-item {
+      background: #f6f2fc;
+      border-radius: 10px;
+      padding: 1.2em 1em;
+      box-shadow: 0 1px 6px #c8e0fd26;
+      text-align: center;
+    }
+    .service-item h3 {
+      color: #6241ab;
+      margin: 0.4em 0 0.6em;
+      font-size: 1.1em;
+    }
+    .service-item p {
+      color: #3f364c;
+      font-size: 0.98em;
+    }
+    .gallery-items {
+      display: flex;
+      gap: 1.5em;
+      overflow-x: auto;
+      padding-bottom: 1em;
+      margin-bottom: 1em;
+    }
+    .gallery-item {
+      min-width: 190px;
+      background: #e0f5fc;
+      border-radius: 10px;
+      text-align: center;
+      padding: 1em;
+      box-shadow: 0 1px 5px #b2e3fd88;
+    }
+    .gallery-item img {
+      max-width: 150px;
+      max-height: 120px;
+      border-radius: 8px;
+      background: #fff;
+    }
+    .gallery-item span {
+      display: block;
+      margin-top: 0.5em;
+      font-size: 1em;
+      color: #5a2fc9;
+      font-weight: 500;
+    }
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1em;
+      max-width: 380px;
+      margin: 0 auto;
+    }
+    .contact-form input, .contact-form textarea {
+      border: 1px solid #e8dafd;
+      border-radius: 7px;
+      padding: 10px;
+      font-size: 1em;
+    }
+    .contact-form button {
+      background: linear-gradient(90deg, #6c42ee 0%, #fac748 100%);
+      color: #fff;
+      border: none;
+      border-radius: 7px;
+      font-size: 1.06em;
+      font-weight: 700;
+      padding: 0.85em;
+      cursor: pointer;
+      transition: background 0.17s;
+    }
+    .contact-form button:hover {
+      background: linear-gradient(90deg, #fac748 0%, #6c42ee 100%);
+      color: #432f68;
+    }
+    footer {
+      background: #432f68;
+      color: #fff;
+      text-align: center;
+      padding: 1.1em 0 0.7em;
+      margin-top: 2em;
+      font-size: 0.97em;
+      letter-spacing: 0.09em;
+    }
+    @media (max-width: 750px){
+      header h1 { font-size: 1.18em; }
+      section { margin: 1.5em 0.5em; }
+      .gallery-items { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ATM Creations</h1>
+    <p>Transform · Heal · Create<br>
+      Life Coaching | Counseling | Therapy | Mandala Art
+    </p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Mandala Art</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="about" id="about">
+    <h2>About ATM Creations</h2>
+    <p>
+      ATM Creations is a unique holistic wellness hub founded by an experienced professional in Life Coaching, Counseling, Life Skills Training, NLP Mastery, Hypno & Psychotherapy, and Mandala Art. Here, transformation meets creativity and healing—empowering you on your journey of self-improvement, confidence, and artistic expression.
+    </p>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="service-list">
+      <div class="service-item">
+        <h3>Life Coach</h3>
+        <p>Personalized goal-setting, mindset shifts, and action planning for lasting change.</p>
+      </div>
+      <div class="service-item">
+        <h3>Counselor</h3>
+        <p>Confidential support for stress, anxiety, relationships, and life’s transitions.</p>
+      </div>
+      <div class="service-item">
+        <h3>Life Skills Trainer</h3>
+        <p>Empowering workshops for communication, emotional intelligence, and resilience.</p>
+      </div>
+      <div class="service-item">
+        <h3>NLP Master Practitioner</h3>
+        <p>Harness the power of Neuro-Linguistic Programming for personal transformation.</p>
+      </div>
+      <div class="service-item">
+        <h3>Hypnotherapist</h3>
+        <p>Safe, guided sessions for breaking habits, healing, and subconscious growth.</p>
+      </div>
+      <div class="service-item">
+        <h3>Psychotherapist</h3>
+        <p>Individual and group therapy rooted in empathy, science, and compassion.</p>
+      </div>
+      <div class="service-item">
+        <h3>Mandala Artist</h3>
+        <p>Express and heal through custom Mandala workshops, art therapy, and creations.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <h2>Mandala Art Gallery</h2>
+    <div class="gallery-items">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=200&q=80" alt="Mandala 1">
+        <span>Balance Mandala</span>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1465101178521-c1a9136a3b99?auto=format&fit=crop&w=200&q=80" alt="Mandala 2">
+        <span>Healing Energy</span>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=200&q=80" alt="Mandala 3">
+        <span>Harmony Series</span>
+      </div>
+      <!-- Add more art as required -->
+    </div>
+    <p style="text-align:center; color:#9465e5;">Workshops · Custom Artwork · Mandala Therapy</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Get in Touch / Book a Session</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message / Service Interest..." rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 ATM Creations • Life Coach | NLP | Therapy | Mandala Art
+  </footer>
+</body>
+</html>
